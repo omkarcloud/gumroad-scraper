@@ -1,0 +1,12 @@
+services:
+  gumroad-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional: your own connection reaches every page. Gumroad lets one IP open about
+      # 20 product pages a minute; for more, set a datacenter proxy that gives each
+      # connection a new IP.
+      # - GUMROAD_PROXY=http://user:pass@host:port

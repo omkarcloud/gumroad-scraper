@@ -1,0 +1,86 @@
+{
+ "api_version": 1,
+ "id": "dbX0cXLP3GuQPR5SqPsypg==",
+ "permalink": "thelightlaneconstellation",
+ "name": "The Lightlane Constellation",
+ "native_type": "digital",
+ "url": "https://lightlanehomeopathy.gumroad.com/l/thelightlaneconstellation",
+ "thumbnail_url": "https://public-files.gumroad.com/l05yhkeysv65p8yf5rdyt63xilh4",
+ "created_at": "2025-10-22T21:27:17Z",
+ "updated_at": "2026-10-31T04:16:54Z",
+ "seller": {
+  "id": "2693237673786",
+  "name": "Lightlane Homeopathy",
+  "avatar_url": "https://public-files.gumroad.com/89wlriaxkavncw1g9c64kh8nhedt",
+  "profile_url": "https://lightlanehomeopathy.gumroad.com/",
+  "is_verified": false
+ },
+ "price_cents": 9900,
+ "currency_code": "usd",
+ "price_formatted": "$99",
+ "display_price": {
+  "price": "$99",
+  "price_cents": 9900,
+  "currency_code": "usd",
+  "localized": false
+ },
+ "is_pay_what_you_want": false,
+ "suggested_price_cents": null,
+ "is_recurring_billing": false,
+ "is_tiered_membership": false,
+ "recurrences": null,
+ "free_trial": null,
+ "description_html": "<h2>Your homeopathy study and practice, connected.</h2><p>The Lightlane Constellation brings together five Notion workspaces for your studies, materia medica, clinical research, casework and remedy collection.</p><p>Keep lecture notes, remedy observations, clinical questions and case reflections organised, then build upon them as your knowledge and practice develop.</p><h3>Five workspaces. One connected system.</h3><h3>Lightlane Study Space</h3><p>Organise lectures, tutorials, drop-ins, resources and course material by trimester, week, subject and topic.</p><h3>Lightlane Materia Medica Workspace</h3><p>Build your own remedy reference with observations, research and remedy relationships. Includes 85 partially preloaded remedies, one fully completed example, and templates for Plant, Animal, Mineral, Bach Flower Essences, Tissue Salts and Narayani remedies.</p><h3>Lightlane Clinical Companion</h3><p>Develop a reference for conditions, clinical presentations, aetiology, modalities, red flags, remedy differentiation, clinical pearls and your research.</p><h3>Lightlane Clinic Room</h3><p>Organise casework, appointments, clinical history, follow-ups, tasks, portfolio notes and reflections, from student clinic through to practice.</p><h3>Lightlane Dispensary</h3><p>Catalogue your remedy collection, record potencies and stock, and track what needs replenishing.</p><h3>What you learn has somewhere to go.</h3><p>A lecture can lead you to a remedy. A remedy can connect to a clinical condition. A condition can connect to a case. A case can send you back into study.</p><p>Each workspace has its own purpose. Together, they give you a system you can adapt to the way you study and practise.</p><h3>From Lightlane users</h3><blockquote>\n<p>“As a new student I highly recommend using Lightlane and doing it properly from the get-go. Future you will thank you!”</p>\n<p>RMDY student</p>\n</blockquote><blockquote>\n<p>“This was just what I was looking for! Thank you for helping me simplify my practice.”</p>\n<p>AHE graduate &amp; practising homeopath</p>\n</blockquote><h3>Made in Notion. Yours to customise.</h3><p>Add notes and research, rename properties, change views, expand databases and develop your own categories. No previous Notion experience is required. The workspaces are designed for use with Notion's free plan.</p><p>After purchase, your welcome instructions and five workspace access links are available directly in Gumroad. Open each template and duplicate it into your own Notion account.</p><h3>US$99 for the five-workspace bundle</h3><p>Use <strong>LOVELIGHTLANE</strong> for <strong>US$30 off</strong>, bringing the price to <strong>US$69 through 31 October 2026</strong>.</p><h3>Using Lightlane for casework</h3><p>Use coded identifiers or anonymised references rather than client names or other directly identifying information. You are responsible for managing permissions, backups and information in accordance with the privacy, record-keeping and professional requirements that apply to you.</p><p>Lightlane provides organisational and educational tools. Your workspaces are self-managed within your Notion account.</p><p><strong>This is life in the Lightlane. Enjoy!</strong></p>",
+ "summary": "Five Notion workspaces for your homeopathy studies, materia medica, clinical research, casework and remedy collection.",
+ "covers": [
+  {
+   "url": "https://public-files.gumroad.com/884624aqjka3nqve3ofyg10fnwlc",
+   "original_url": "https://public-files.gumroad.com/hn5kab4pccfb5y9ch3jfrlshrkuk",
+   "thumbnail": null,
+   "id": "3d0f98a64697d92ae279f7875ce1dc5f",
+   "type": "image",
+   "filetype": "png",
+   "width": 670,
+   "height": 376,
+   "native_width": 1280,
+   "native_height": 720
+  }
+ ],
+ "attributes": [],
+ "ratings": {
+  "count": 8,
+  "average": 5.0,
+  "percentages": [
+   0,
+   0,
+   0,
+   0,
+   100
+  ]
+ },
+ "reviews": [
+  {
+   "id": "NeFtKs0YJ3WSIDL9_JMosg==",
+   "rating": 5,
+   "message": "Lightlane and its brilliant visionary, Helinor - they are the best.  These workspaces are saving my life, sanity and soul!  I will be forever grateful that Helinor came into my life and to see her hard work being birthed and enjoyed around the world is pure joy!  Thank you so much x  ",
+   "rater": {
+    "avatar_url": "https://assets.gumroad.com/images/gumroad-default-avatar-5.png",
+    "name": "Anonymous"
+   },
+   "created_at": "2026-10-14T07:24:45Z",
+   "response": null
+  }
+ ],
+ "sales_count": null,
+ "options": [],
+ "quantity_remaining": null,
+ "is_quantity_enabled": false,
+ "is_sales_limited": false,
+ "is_published": true,
+ "is_physical": false,
+ "refund_policy": {
+  "title": "No refunds allowed",
+  "fine_print": "<p>✴️ Refund Policy</p>\n\n<p>Because these are digital products, all sales are final and non-refundable. Once purchased, you’ll receive instant access to your template files and materials.</p>\n\n<p>If you encounter any issues accessing your download, please reach out — Lightlane is committed to ensuring you can open, duplicate, and use your template as intended.</p>",
+  "updated_at": "2026-07-20"
+ }
+}
