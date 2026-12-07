@@ -16,6 +16,7 @@ import pytest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import cache  # noqa: E402
+from cache import DontCache  # noqa: E402
 import config  # noqa: E402
 from gumroad import api, fetch, refs  # noqa: E402
 from scraper_errors import BadRequest, Blocked, NotFound, UpstreamError  # noqa: E402
@@ -166,22 +167,26 @@ def test_details_survive_a_failed_record(monkeypatch):
 
 
 class Rows:
-    """A stand-in for the response cache: the rows it was given."""
+    """A stand-in for the response cache: the rows it was given. `call` takes
+    cached_call's place in api.py, so the test holds on any cache behind it."""
 
     def __init__(self):
         self.rows = {}
 
-    def get(self, namespace, data):
+    def call(self, namespace, data, fn, ttl, cache=True, refresh=False):
         key = (namespace, json.dumps(data, sort_keys=True))
-        return {"data": json.loads(self.rows[key])} if key in self.rows else None
-
-    def put(self, namespace, data, result, ttl):
-        self.rows[(namespace, json.dumps(data, sort_keys=True))] = json.dumps(result)
+        if key in self.rows and not refresh:
+            return json.loads(self.rows[key])
+        result = fn(**data)
+        if isinstance(result, DontCache):
+            return result.data                             # served, not kept
+        self.rows[key] = json.dumps(result)
+        return result
 
 
 def test_details_without_their_dates_are_not_kept(monkeypatch):
     rows = Rows()
-    monkeypatch.setattr(cache, "storage", lambda: rows)
+    monkeypatch.setattr(api, "cached_call", rows.call)
     pages = answers(monkeypatch, "fetch_product_page", (PRODUCT, page("product_ebook")))
     answers(monkeypatch, "fetch_product_json", fetch.GumroadUpstreamError("HTTP 503"), load("product_ebook_record"))
     assert api.products_details(product=PRODUCT)["created_at"] is None
